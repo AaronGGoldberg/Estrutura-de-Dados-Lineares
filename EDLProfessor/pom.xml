@@ -31,9 +31,33 @@
 
     <profiles>
         <profile>
+            <id>filaimpressora</id>
+            <properties>
+                <exec.mainClass>br.com.edl20262.aplicacoes.impressoraapp.Impressora</exec.mainClass>
+            </properties>
+        </profile>
+        <profile>
+            <id>sensor</id>
+            <properties>
+                <exec.mainClass>br.com.edl20262.aplicacoes.sensores.SensorApplication</exec.mainClass>
+            </properties>
+        </profile>
+        <profile>
             <id>lista-demo</id>
             <properties>
                 <exec.mainClass>br.com.edl20262.aplicacoes.ListaDemoApplication</exec.mainClass>
+            </properties>
+        </profile>
+        <profile>
+            <id>biblio</id>
+            <properties>
+                <exec.mainClass>br.com.edl20262.aplicacoes.biblioteca.BibliotecaApplication</exec.mainClass>
+            </properties>
+        </profile>
+        <profile>
+            <id>impressora</id>
+            <properties>
+                <exec.mainClass>br.com.edl20262.aplicacoes.impressao.ImpressoraApplication</exec.mainClass>
             </properties>
         </profile>
         <profile>
@@ -49,22 +73,40 @@
             </properties>
         </profile>
         <profile>
+            <id>deque</id>
+            <properties>
+                <exec.mainClass>br.com.edl20262.aplicacoes.DequeDemoApplication</exec.mainClass>
+            </properties>
+        </profile>
+        <profile>
             <id>pilha-ex04</id>
             <properties>
                 <exec.mainClass>br.com.edl20262.aplicacoes.expressoes.ExpressaoApplication</exec.mainClass>
             </properties>
+        </profile>
+        <profile>
+            <id>historico</id>
+            <properties>
+                <exec.mainClass>br.com.edl20262.aplicacoes.historico.HistoricoNavegacao</exec.mainClass>
+            </properties>
             
         </profile>
         <profile>
-            <id>pilha-demo</id>
+            <id>validador-html</id>
             <properties>
-                <exec.mainClass>br.com.edl20262.aplicacoes.PilhaDemoApplication</exec.mainClass>
+                <exec.mainClass>br.com.edl20262.aplicacoes.lista01.validadorhtml.ValidadorHTML</exec.mainClass>
             </properties>
         </profile>
         <profile>
             <id>fila-demo</id>
             <properties>
-                <exec.mainClass>br.com.edl20262.aplicacoes.FilaDemoApplication</exec.mainClass>
+                <exec.mainClass>br.com.edl20262.aplicacoes.FilaVetorDemoApplication</exec.mainClass>
+            </properties>
+        </profile>
+        <profile>
+            <id>versao</id>
+            <properties>
+                <exec.mainClass>br.com.edl20262.aplicacoes.versionador.VersionadorAPP</exec.mainClass>
             </properties>
         </profile>
     </profiles>
